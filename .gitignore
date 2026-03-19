@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Local configs
+config.json
+*_ui_state.json
+
+# Logs
+*.log
+
+# Cache / temp
+.cache/
+temp/
+tmp/
+
+# ComfyUI generated or local-only content
+output/
+input/
+
+# Optional: ignore local test images/data if needed later
+# test_data/
+# samples/
